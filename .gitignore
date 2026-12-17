@@ -3,6 +3,6 @@ dist/
 .env
 .env.local
 *.log
-uploads/
+/uploads/
 .cloud-attachments/
 .freebuff/
