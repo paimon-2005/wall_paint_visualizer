@@ -1,0 +1,13 @@
+{
+  "name": "smart-wall-paint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Wall Paint Visualizer - Express API serving the built React app as one web service",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "cd client && npm install --include=dev && npm run build && cd ../server && npm install --include=dev && npm run build",
+    "start": "cd server && npm start"
+  }
+}
